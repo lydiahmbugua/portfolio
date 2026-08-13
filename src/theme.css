@@ -1,3 +1,5 @@
+/* theme.css */
+
 :root {
   /* ---- Raw palette (from Identity Kit) ---- */
   --magenta-bloom: #db2763;
@@ -14,4 +16,21 @@
   /* ---- Typography ---- */
   --font-heading: "Gochi Hand", cursive;
   --font-body: "Playfair Display", serif;
+}
+[data-theme="dark"] {
+  /* ---- Raw palette additions ---- */
+  --plum-black: #170f16; /* warm near-black, magenta undertone instead of neutral gray */
+  --plum-surface: #271a29; /* one step up, for nav/cards/anything that needs to sit above the background */
+  --magenta-bright: #ff6f9c; /* lightened magenta-bloom, for text/links on dark (raw DB2763 fails contrast as body text) */
+
+  /* ---- Semantic tokens ---- */
+  --color-primary: var(--magenta-bright);
+  --color-accent: var(
+    --bright-lavender
+  ); /* unchanged — B388EB already has strong contrast on dark */
+  --color-background: var(--plum-black);
+  --color-surface: var(
+    --plum-surface
+  ); /* new token — light theme can alias this to white or azure-mist */
+  --color-text: var(--azure-mist); /* unchanged — reads great on dark */
 }

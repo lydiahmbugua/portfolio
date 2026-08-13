@@ -3,7 +3,6 @@ import styles from "./Nav.module.css";
 import logo from "./assets/logo.png";
 import logoHover from "./assets/logo-hover.png";
 import moon from "./assets/moon.jpg";
-import sun from "./assets/sun.png";
 
 function Nav() {
   return (
