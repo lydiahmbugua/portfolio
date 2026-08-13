@@ -1,0 +1,17 @@
+:root {
+  /* ---- Raw palette (from Identity Kit) ---- */
+  --magenta-bloom: #db2763;
+  --bright-lavender: #b388eb;
+  --azure-mist: #eafffd;
+  --onyx: #0f110c;
+
+  /* ---- Semantic color tokens ---- */
+  --color-primary: var(--magenta-bloom);
+  --color-accent: var(--bright-lavender);
+  --color-background: var(--azure-mist);
+  --color-text: var(--onyx);
+
+  /* ---- Typography ---- */
+  --font-heading: "Gochi Hand", cursive;
+  --font-body: "Playfair Display", serif;
+}
